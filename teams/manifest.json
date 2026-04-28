@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "d2fad4bf-ac67-42c2-9b89-ecf05c784a7e",
+  "packageName": "com.o365mcsp.profileadmin",
+  "developer": {
+    "name": "O365 MCSP",
+    "websiteUrl": "https://{teamSiteDomain}{teamSitePath}",
+    "privacyUrl": "https://{teamSiteDomain}{teamSitePath}",
+    "termsOfUseUrl": "https://{teamSiteDomain}{teamSitePath}"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Profile Admin",
+    "full": "Profile Admin Dashboard"
+  },
+  "description": {
+    "short": "Modern SPFx profile dashboard for Teams.",
+    "full": "Use Profile Admin in Microsoft Teams to surface a modern profile-style SharePoint dashboard with people, document, and list insights."
+  },
+  "accentColor": "#0f172a",
+  "staticTabs": [
+    {
+      "entityId": "profileAdminPersonal",
+      "name": "Profile Admin",
+      "contentUrl": "https://{teamSiteDomain}{teamSitePath}/_layouts/15/TeamsLogon.aspx?SPFX=true&dest={teamSitePath}/_layouts/15/teamshostedapp.aspx%3Fteams%26personal%26componentId=d2fad4bf-ac67-42c2-9b89-ecf05c784a7e%26forceLocale={locale}",
+      "websiteUrl": "https://{teamSiteDomain}{teamSitePath}/_layouts/15/TeamsLogon.aspx?SPFX=true&dest={teamSitePath}/_layouts/15/teamshostedapp.aspx%3Fteams%26personal%26componentId=d2fad4bf-ac67-42c2-9b89-ecf05c784a7e%26forceLocale={locale}",
+      "scopes": [
+        "personal"
+      ]
+    }
+  ],
+  "configurableTabs": [
+    {
+      "configurationUrl": "https://{teamSiteDomain}{teamSitePath}/_layouts/15/TeamsLogon.aspx?SPFX=true&dest={teamSitePath}/_layouts/15/teamshostedapp.aspx%3FopenPropertyPane=true%26teams%26componentId=d2fad4bf-ac67-42c2-9b89-ecf05c784a7e%26forceLocale={locale}",
+      "canUpdateConfiguration": true,
+      "scopes": [
+        "team",
+        "groupchat"
+      ]
+    }
+  ],
+  "permissions": [
+    "identity"
+  ],
+  "validDomains": [
+    "{teamSiteDomain}"
+  ],
+  "webApplicationInfo": {
+    "id": "00000003-0000-0ff1-ce00-000000000000",
+    "resource": "https://{teamSiteDomain}"
+  }
+}

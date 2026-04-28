@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "profile-admin-spfx-client-side-solution",
+    "id": "2357dea0-7cbf-4b49-af90-12a53b58374e",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Profile Admin SPFx dashboard for SharePoint and Teams"
+      },
+      "longDescription": {
+        "default": "Profile Admin is a modern SPFx starter inspired by admin profile dashboards and packaged for both SharePoint and Teams."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "Profile Admin Feature",
+        "description": "Activates the Profile Admin SharePoint and Teams experience.",
+        "id": "ba2c369c-640e-4f83-af6e-d452b53d7fff",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/profile-admin-spfx.sppkg"
+  }
+}
